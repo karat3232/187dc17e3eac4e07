@@ -1,0 +1,543 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:02.96,0:00:05.05,Default,,0,0,0,,[MIKI]\NSame old morning.
+Dialogue: 1,0:00:05.05,0:00:07.43,Default,,0,0,0,,Same old route.
+Dialogue: 1,0:00:07.43,0:00:10.64,Default,,0,0,0,,And same old me.
+Dialogue: 1,0:00:10.64,0:00:13.22,Default,,0,0,0,,[STUDENTS chattering]
+Dialogue: 1,0:00:15.14,0:00:17.27,Default,,0,0,0,,[STUDENT A] Hey, how'd you do\Non the math test?
+Dialogue: 1,0:00:17.27,0:00:20.15,Default,,0,0,0,,[STUDENT B]\NBad. Like super-mega bad!
+Dialogue: 1,0:00:20.15,0:00:22.48,Default,,0,0,0,,[exhales]
+Dialogue: 1,0:00:22.48,0:00:24.19,Default,,0,0,0,,[MIKI]\NI just don't get it.
+Dialogue: 1,0:00:24.19,0:00:27.40,Default,,0,0,0,,Having fun seems second\Nnature to everyone but me.
+Dialogue: 1,0:00:27.40,0:00:30.78,Default,,0,0,0,,[AYA laughs]\NTop of the mornin' to you, Miki!
+Dialogue: 1,0:00:30.78,0:00:32.83,Default,,0,0,0,,Oh, hi, Takayashiki.
+Dialogue: 1,0:00:32.83,0:00:35.70,Default,,0,0,0,,Hey. I thought we were past\Nthe point of formalities!
+Dialogue: 1,0:00:35.70,0:00:37.75,Default,,0,0,0,,Just call me Aya from now on.
+Dialogue: 1,0:00:37.75,0:00:39.83,Default,,0,0,0,,Your... first name?
+Dialogue: 1,0:00:39.83,0:00:43.00,Default,,0,0,0,,Yep! C'mon, we're gonna be late!
+Dialogue: 1,0:00:45.25,0:00:46.42,Default,,0,0,0,,[MIKI]\NThat's right.
+Dialogue: 1,0:00:46.42,0:00:48.59,Default,,0,0,0,,Not everything is\Nthe same as before.
+Dialogue: 1,0:00:48.59,0:00:50.09,Default,,0,0,0,,[AYA]\NHey, what's up, Midori?
+Dialogue: 1,0:00:50.09,0:00:52.72,Default,,0,0,0,,Uh! What? Did you just...?
+Dialogue: 1,0:00:52.72,0:00:54.39,Default,,0,0,0,,Hi. Good morning.
+Dialogue: 1,0:00:54.39,0:00:55.35,Default,,0,0,0,,You seem well.
+Dialogue: 1,0:00:55.35,0:00:58.43,Default,,0,0,0,,Hold up. What's with the face?\NYou miss breakfast?
+Dialogue: 1,0:00:58.43,0:00:59.85,Default,,0,0,0,,That's not it.
+Dialogue: 1,0:00:59.85,0:01:02.73,Default,,0,0,0,,What made you decide to start\Nusing my first name?
+Dialogue: 1,0:01:02.73,0:01:03.90,Default,,0,0,0,,[AYA]\NBecause it didn't feel right
+Dialogue: 1,0:01:03.90,0:01:05.65,Default,,0,0,0,,to keep calling you "Class Rep."
+Dialogue: 1,0:01:05.65,0:01:06.94,Default,,0,0,0,,You're more than that.
+Dialogue: 1,0:01:06.94,0:01:08.32,Default,,0,0,0,,[MIKI]\NI agree.
+Dialogue: 1,0:01:08.32,0:01:12.32,Default,,0,0,0,,Even so, being on a first\Nname basis, that's a big step.
+Dialogue: 1,0:01:12.32,0:01:13.53,Default,,0,0,0,,No worries.
+Dialogue: 1,0:01:13.53,0:01:16.29,Default,,0,0,0,,I'm an ace at skipping stairs\Nand it's great cardio!
+Dialogue: 1,0:01:16.29,0:01:18.75,Default,,0,0,0,,I meant a proverbial staircase!
+Dialogue: 1,0:01:18.75,0:01:22.25,Default,,0,0,0,,All stairs aside, I owe you one.
+Dialogue: 1,0:01:22.25,0:01:26.17,Default,,0,0,0,,For helping me yesterday.\NSo thank you.
+Dialogue: 1,0:01:26.17,0:01:29.38,Default,,0,0,0,,But I will be joining\Nas her teammate.
+Dialogue: 1,0:01:29.38,0:01:32.01,Default,,0,0,0,,Oh. That wasn't a big deal.
+Dialogue: 1,0:01:32.01,0:01:34.26,Default,,0,0,0,,[MIKI] It was. I had\Nno clue what I was doing
+Dialogue: 1,0:01:34.26,0:01:37.01,Default,,0,0,0,,and the longer we played,\Nthe more anxious I got.
+Dialogue: 1,0:01:37.01,0:01:38.52,Default,,0,0,0,,But thanks to you, Ono,
+Dialogue: 1,0:01:38.52,0:01:41.52,Default,,0,0,0,,I was able to relax\Nand actually have fun!
+Dialogue: 1,0:01:41.52,0:01:44.36,Default,,0,0,0,,[gasps] You really mean it?
+Dialogue: 1,0:01:44.36,0:01:46.86,Default,,0,0,0,,Well, I suppose it\Ncan't be helped.
+Dialogue: 1,0:01:46.86,0:01:47.65,Default,,0,0,0,,Uh?
+Dialogue: 1,0:01:47.65,0:01:50.82,Default,,0,0,0,,Call me Midori, and I'll\Nstart calling you Miki.
+Dialogue: 1,0:01:50.82,0:01:51.78,Default,,0,0,0,,[MIKI, AYA gasp]
+Dialogue: 1,0:01:51.78,0:01:53.03,Default,,0,0,0,,It's only fitting.
+Dialogue: 1,0:01:53.03,0:01:56.70,Default,,0,0,0,,Fellow champions should be on\Na first-name basis, right?
+Dialogue: 1,0:01:56.70,0:01:57.62,Default,,0,0,0,,I guess.
+Dialogue: 1,0:01:57.62,0:01:58.58,Default,,0,0,0,,Right!
+Dialogue: 1,0:01:58.58,0:02:02.04,Default,,0,0,0,,[MIKI]\NOh. In that case, um...
+Dialogue: 1,0:02:02.04,0:02:05.17,Default,,0,0,0,,Then Midori it is.
+Dialogue: 1,0:02:06.63,0:02:08.67,Default,,0,0,0,,[MIDORI]\NThat sounded nice.
+Dialogue: 1,0:02:08.67,0:02:10.30,Default,,0,0,0,,Very nice.
+Dialogue: 1,0:02:10.30,0:02:11.55,Default,,0,0,0,,Uh.
+Dialogue: 1,0:02:11.55,0:02:13.05,Default,,0,0,0,,Say what? Okay.
+Dialogue: 1,0:02:13.05,0:02:16.26,Default,,0,0,0,,So, how many steps were\Nskipped for that level?
+Dialogue: 1,0:03:47.60,0:03:49.69,Default,,0,0,0,,[MIKI]\NI have to admit I was surprised.
+Dialogue: 1,0:03:49.69,0:03:52.73,Default,,0,0,0,,I had no idea you were so\Nknowledgeable about games.
+Dialogue: 1,0:03:52.73,0:03:55.24,Default,,0,0,0,,Let alone that you work in\Na shop dedicated to them.
+Dialogue: 1,0:03:55.24,0:03:56.99,Default,,0,0,0,,That's thanks to my family.
+Dialogue: 1,0:03:56.99,0:04:00.07,Default,,0,0,0,,I've been exposed to all sorts\Nof games since I was little.
+Dialogue: 1,0:04:00.07,0:04:02.49,Default,,0,0,0,,I may have lost,\Nbut it was fun!
+Dialogue: 1,0:04:02.49,0:04:04.66,Default,,0,0,0,,I really liked {\i1}Marrakech{\i0}!
+Dialogue: 1,0:04:04.66,0:04:06.00,Default,,0,0,0,,We should try it again!
+Dialogue: 1,0:04:06.00,0:04:09.58,Default,,0,0,0,,[AYA] Yeah! You got any games we\Ncould play right this second?
+Dialogue: 1,0:04:09.58,0:04:10.58,Default,,0,0,0,,Please say yes!
+Dialogue: 1,0:04:10.58,0:04:11.96,Default,,0,0,0,,Impeccable timing.
+Dialogue: 1,0:04:11.96,0:04:14.21,Default,,0,0,0,,Class will be starting\Nin just a few minutes.
+Dialogue: 1,0:04:14.21,0:04:16.42,Default,,0,0,0,,Oh. I forgot.
+Dialogue: 1,0:04:16.42,0:04:18.88,Default,,0,0,0,,We can play one of my games\Nwhen class lets out.
+Dialogue: 1,0:04:18.88,0:04:20.59,Default,,0,0,0,,[AYA]\NSo you did bring some?
+Dialogue: 1,0:04:20.59,0:04:23.68,Default,,0,0,0,,Wait. Then the school doesn't\Nmind you having them?
+Dialogue: 1,0:04:23.68,0:04:25.98,Default,,0,0,0,,[MIDORI] As long as we partake\Nin them after school hours,
+Dialogue: 1,0:04:25.98,0:04:27.10,Default,,0,0,0,,we're in the clear.
+Dialogue: 1,0:04:27.10,0:04:28.39,Default,,0,0,0,,I can't wait!
+Dialogue: 1,0:04:28.39,0:04:29.90,Default,,0,0,0,,Bring on the games!
+Dialogue: 1,0:04:29.90,0:04:31.31,Default,,0,0,0,,How psyched are you?
+Dialogue: 1,0:04:31.31,0:04:34.11,Default,,0,0,0,,[MIKI] Very! I wonder\Nwhat kind she brought.
+Dialogue: 1,0:04:34.11,0:04:35.44,Default,,0,0,0,,Uh?
+Dialogue: 1,0:04:35.44,0:04:40.32,Default,,0,0,0,,[MIKI] Is he spacing out?\NOr is he staring at us?
+Dialogue: 1,0:04:40.32,0:04:41.82,Default,,0,0,0,,[AYA]\NHey, Earth to Miki.
+Dialogue: 1,0:04:41.82,0:04:44.45,Default,,0,0,0,,[gasps] Sorry about that.
+Dialogue: 1,0:04:44.45,0:04:46.95,Default,,0,0,0,,So! What type of games\Ndid you bring?
+Dialogue: 1,0:04:46.95,0:04:48.41,Default,,0,0,0,,[MIDORI] Classified.\NYou'll have to wait and see.
+Dialogue: 1,0:04:48.41,0:04:50.33,Default,,0,0,0,,[SHOUTA]\NWow. That smile of hers
+Dialogue: 1,0:04:50.33,0:04:52.71,Default,,0,0,0,,really lights up\Na room, doesn't it?
+Dialogue: 1,0:04:57.51,0:04:59.80,Default,,0,0,0,,[AYA]\NOoh! Looks like I found my seat!
+Dialogue: 1,0:04:59.80,0:05:01.84,Default,,0,0,0,,I'm Aya Takayashki.
+Dialogue: 1,0:05:01.84,0:05:03.55,Default,,0,0,0,,Nice to meet you, neighbor!
+Dialogue: 1,0:05:03.55,0:05:05.39,Default,,0,0,0,,You as well.
+Dialogue: 1,0:05:05.39,0:05:07.64,Default,,0,0,0,,Same goes to you,\Nmy other neighbor.
+Dialogue: 1,0:05:07.64,0:05:10.73,Default,,0,0,0,,Uh. Sure. Back at ya.
+Dialogue: 1,0:05:12.98,0:05:14.36,Default,,0,0,0,,[laughs]
+Dialogue: 1,0:05:15.86,0:05:17.19,Default,,0,0,0,,[SHOUTA]\NI can count the number of words
+Dialogue: 1,0:05:17.19,0:05:19.28,Default,,0,0,0,,we've exchanged since\Nthen on one hand.
+Dialogue: 1,0:05:19.28,0:05:23.12,Default,,0,0,0,,She barely even knows I exist,\Nand I sit right next to her!
+Dialogue: 1,0:05:23.12,0:05:27.58,Default,,0,0,0,,I can change this!\NI {\i1}will{\i0} change this!
+Dialogue: 1,0:05:27.58,0:05:28.83,Default,,0,0,0,,[TEACHER A]\NSo in this case,
+Dialogue: 1,0:05:28.83,0:05:31.21,Default,,0,0,0,,you want to focus\Non a specific numeral.
+Dialogue: 1,0:05:31.21,0:05:33.63,Default,,0,0,0,,Take a look at the order\Nand coefficient.
+Dialogue: 1,0:05:33.63,0:05:35.92,Default,,0,0,0,,[SHOUTA]\NNow's my chance.
+Dialogue: 1,0:05:37.17,0:05:39.42,Default,,0,0,0,,[SHOUTA]\NHuh? No!
+Dialogue: 1,0:05:40.97,0:05:41.80,Default,,0,0,0,,Here.
+Dialogue: 1,0:05:41.80,0:05:44.85,Default,,0,0,0,,[SHOUTA]\NOh, you're the best.
+Dialogue: 1,0:05:44.85,0:05:47.68,Default,,0,0,0,,[AYA]\NOh, no! I forgot my dictionary!
+Dialogue: 1,0:05:47.68,0:05:49.31,Default,,0,0,0,,Uh, hey, if you want...
+Dialogue: 1,0:05:49.31,0:05:50.81,Default,,0,0,0,,You can just share mine!
+Dialogue: 1,0:05:50.81,0:05:52.98,Default,,0,0,0,,You're a lifesaver!
+Dialogue: 1,0:05:52.98,0:05:54.81,Default,,0,0,0,,[SHOUTA grumbles]
+Dialogue: 1,0:05:56.40,0:05:59.07,Default,,0,0,0,,[AYA] Finally! Once we clean,\Nwe're home free!
+Dialogue: 1,0:05:59.07,0:06:01.65,Default,,0,0,0,,Then it's game time! You ready?
+Dialogue: 1,0:06:01.65,0:06:03.28,Default,,0,0,0,,[SHOUTA]\NFailure is no longer an option!
+Dialogue: 1,0:06:03.28,0:06:07.24,Default,,0,0,0,,Perfect timing! Hey cleaning\Ncrew, here's the dustpan!
+Dialogue: 1,0:06:07.24,0:06:08.87,Default,,0,0,0,,[AYA]\NYay! Let's get to work!
+Dialogue: 1,0:06:08.87,0:06:10.62,Default,,0,0,0,,[sighs]
+Dialogue: 1,0:06:12.71,0:06:14.00,Default,,0,0,0,,[GIRL A]\NTime to head home.
+Dialogue: 1,0:06:14.00,0:06:16.25,Default,,0,0,0,,Wanna grab a snack first?
+Dialogue: 1,0:06:16.25,0:06:17.46,Default,,0,0,0,,[exhales]
+Dialogue: 1,0:06:17.46,0:06:20.30,Default,,0,0,0,,[SHOUTA] I didn't mange\Nto get a single word in.
+Dialogue: 1,0:06:20.30,0:06:22.97,Default,,0,0,0,,What the heck?\NHow'd I screw this up?
+Dialogue: 1,0:06:22.97,0:06:26.10,Default,,0,0,0,,She was right there\Nin front of me!
+Dialogue: 1,0:06:26.10,0:06:29.26,Default,,0,0,0,,Ah, well. Tomorrow's a new day.
+Dialogue: 1,0:06:29.26,0:06:31.48,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:06:31.48,0:06:33.06,Default,,0,0,0,,[SHOUTA]\NIt's Takayashiki!
+Dialogue: 1,0:06:33.06,0:06:34.52,Default,,0,0,0,,And Takekasa...?
+Dialogue: 1,0:06:34.52,0:06:35.52,Default,,0,0,0,,[MIKI]\NBut he was quite nice...
+Dialogue: 1,0:06:35.52,0:06:37.40,Default,,0,0,0,,[SHOUTA] Why are they\Nhanging out after school?
+Dialogue: 1,0:06:37.40,0:06:40.40,Default,,0,0,0,,Ah, who cares?\NThis could be my shot!
+Dialogue: 1,0:06:40.40,0:06:41.32,Default,,0,0,0,,[MIDORI]\NWhat are you doing?
+Dialogue: 1,0:06:41.32,0:06:43.61,Default,,0,0,0,,[yelps] Oh. 'Sup, Ono?
+Dialogue: 1,0:06:43.61,0:06:45.74,Default,,0,0,0,,"What's up" is your weirdness.
+Dialogue: 1,0:06:45.74,0:06:48.08,Default,,0,0,0,,Do you mind stepping aside\Nif you're not going in?
+Dialogue: 1,0:06:48.08,0:06:53.16,Default,,0,0,0,,Um... Whoa, chill out. I just\Nremembered I forgot something.
+Dialogue: 1,0:06:53.16,0:06:55.58,Default,,0,0,0,,Oh, there she is! Hey, girl!
+Dialogue: 1,0:06:55.58,0:06:57.75,Default,,0,0,0,,Huh? You brought a friend?
+Dialogue: 1,0:06:57.75,0:07:00.00,Default,,0,0,0,,Oh. Hey.
+Dialogue: 1,0:07:00.00,0:07:03.09,Default,,0,0,0,,[MIKI] He was the boy staring\Nat us earlier today.
+Dialogue: 1,0:07:03.09,0:07:05.30,Default,,0,0,0,,Wait. You're one\Nof my neighbors!
+Dialogue: 1,0:07:05.30,0:07:07.85,Default,,0,0,0,,Midori, do you two\Nknow each other or...?
+Dialogue: 1,0:07:07.85,0:07:09.97,Default,,0,0,0,,I know you can ignore\Nhim the way I do.
+Dialogue: 1,0:07:09.97,0:07:10.93,Default,,0,0,0,,[SHOUTA]\NHarsh!
+Dialogue: 1,0:07:10.93,0:07:13.10,Default,,0,0,0,,He's just some guy I've\Nbeen stuck in classes with
+Dialogue: 1,0:07:13.10,0:07:14.10,Default,,0,0,0,,since pre-school.
+Dialogue: 1,0:07:14.10,0:07:16.52,Default,,0,0,0,,Oh! He's a childhood friend.
+Dialogue: 1,0:07:16.52,0:07:17.86,Default,,0,0,0,,[MIDORI]\NMore like childhood pain.
+Dialogue: 1,0:07:17.86,0:07:19.40,Default,,0,0,0,,[AYA]\NHmm!
+Dialogue: 1,0:07:19.40,0:07:20.27,Default,,0,0,0,,[SHOUTA gasping]
+Dialogue: 1,0:07:20.27,0:07:24.36,Default,,0,0,0,,[SHOUTA] Oh, man.\NShe's the epitome of cuteness!
+Dialogue: 1,0:07:24.36,0:07:26.99,Default,,0,0,0,,[MIKI]\NThis guy. Don't tell me...!
+Dialogue: 1,0:07:26.99,0:07:29.62,Default,,0,0,0,,Huh? Practicing catching\Nflies, or what?
+Dialogue: 1,0:07:29.62,0:07:30.58,Default,,0,0,0,,Uh!
+Dialogue: 1,0:07:30.58,0:07:33.33,Default,,0,0,0,,Remember what you forgot?\NGrab it and go home already.
+Dialogue: 1,0:07:33.33,0:07:34.33,Default,,0,0,0,,[growls]
+Dialogue: 1,0:07:34.33,0:07:36.00,Default,,0,0,0,,[SHOUTA]\NDammit, Ono!
+Dialogue: 1,0:07:36.00,0:07:39.17,Default,,0,0,0,,This is the closest I've been to\Nmaking any progress whatsoever,
+Dialogue: 1,0:07:39.17,0:07:41.13,Default,,0,0,0,,and yo'u're ruining everything!
+Dialogue: 1,0:07:41.13,0:07:43.34,Default,,0,0,0,,[AYA]\NAww. Don't go now.
+Dialogue: 1,0:07:43.34,0:07:45.59,Default,,0,0,0,,Stick around and\Nplay a game with us!
+Dialogue: 1,0:07:45.59,0:07:46.51,Default,,0,0,0,,[SHOUTA, MIKI]\NUh?!
+Dialogue: 1,0:07:46.51,0:07:48.59,Default,,0,0,0,,Hold on. Are you\Nsure about that?
+Dialogue: 1,0:07:48.59,0:07:49.60,Default,,0,0,0,,Of course!
+Dialogue: 1,0:07:49.60,0:07:52.56,Default,,0,0,0,,Things like this are more fun\Nwith more people, y'know?
+Dialogue: 1,0:07:52.56,0:07:55.52,Default,,0,0,0,,Hey, do you like board\Ngames and stuff like that?
+Dialogue: 1,0:07:55.52,0:07:58.35,Default,,0,0,0,,I do! Absolutely, 100% love 'em!
+Dialogue: 1,0:07:58.35,0:08:00.98,Default,,0,0,0,,What? Since when are you\Na game enthusiast?
+Dialogue: 1,0:08:00.98,0:08:02.40,Default,,0,0,0,,Since shut up!
+Dialogue: 1,0:08:02.40,0:08:04.65,Default,,0,0,0,,I'm playing, and that's that!
+Dialogue: 1,0:08:04.65,0:08:07.36,Default,,0,0,0,,Tanoue, you're such a headache.
+Dialogue: 1,0:08:07.36,0:08:09.41,Default,,0,0,0,,All right!
+Dialogue: 1,0:08:15.08,0:08:18.79,Default,,0,0,0,,So, um. Could you remind me\Nwhat your name is?
+Dialogue: 1,0:08:18.79,0:08:20.21,Default,,0,0,0,,Yeah. Sure.
+Dialogue: 1,0:08:20.21,0:08:22.38,Default,,0,0,0,,It's Shouta Tanoue.
+Dialogue: 1,0:08:22.38,0:08:24.17,Default,,0,0,0,,That's right! Tanoue!
+Dialogue: 1,0:08:24.17,0:08:27.63,Default,,0,0,0,,I felt like a horrible neighbor\Nfor not remembering your name.
+Dialogue: 1,0:08:27.63,0:08:30.89,Default,,0,0,0,,To make up for it, I wish you\Nthe best of luck, in this game!
+Dialogue: 1,0:08:30.89,0:08:32.64,Default,,0,0,0,,Thanks, good luck to you, too!
+Dialogue: 1,0:08:32.64,0:08:35.02,Default,,0,0,0,,The cutie across\Nfrom you is Miki.
+Dialogue: 1,0:08:35.02,0:08:36.39,Default,,0,0,0,,[MIKI]\NHi. Pleasure to meet you.
+Dialogue: 1,0:08:36.39,0:08:39.27,Default,,0,0,0,,Same here.\NNice to make it official.
+Dialogue: 1,0:08:39.27,0:08:41.73,Default,,0,0,0,,That leaves...\Ngame master, Midori!
+Dialogue: 1,0:08:41.73,0:08:43.52,Default,,0,0,0,,But I know you two go\Nway back so... Duh!
+Dialogue: 1,0:08:43.52,0:08:45.86,Default,,0,0,0,,[SHOUTA] Just when I thought she\Ncouldn't get any more amazing!
+Dialogue: 1,0:08:45.86,0:08:48.20,Default,,0,0,0,,She's every bit as sweet\Nas she is adorable!
+Dialogue: 1,0:08:48.20,0:08:50.86,Default,,0,0,0,,Oh, be still my heart!
+Dialogue: 1,0:08:50.86,0:08:54.33,Default,,0,0,0,,So, game master.\NWhat are we playing today?
+Dialogue: 1,0:08:54.33,0:08:56.83,Default,,0,0,0,,[MIDORI]\NRight. Just a sec.
+Dialogue: 1,0:08:58.25,0:08:59.37,Default,,0,0,0,,Ooh!
+Dialogue: 1,0:08:59.37,0:09:01.96,Default,,0,0,0,,Wow. You've gotta be kidding!
+Dialogue: 1,0:09:01.96,0:09:04.54,Default,,0,0,0,,[MIKI]\NYou carry all of these with you?
+Dialogue: 1,0:09:04.54,0:09:07.17,Default,,0,0,0,,[MIDORI] Yes! Card games\Nare easy to transport.
+Dialogue: 1,0:09:07.17,0:09:09.30,Default,,0,0,0,,I've never played a\Nsingle one of these.
+Dialogue: 1,0:09:09.30,0:09:11.39,Default,,0,0,0,,And they all look\Npretty different.
+Dialogue: 1,0:09:11.39,0:09:12.64,Default,,0,0,0,,[MIKI]\NYeah.
+Dialogue: 1,0:09:12.64,0:09:14.60,Default,,0,0,0,,Card games come in many forms.
+Dialogue: 1,0:09:14.60,0:09:17.77,Default,,0,0,0,,There's poker and\N{\i1}Uno,{\i0} and, well,
+Dialogue: 1,0:09:17.77,0:09:19.52,Default,,0,0,0,,they even make\Ntrading card games
+Dialogue: 1,0:09:19.52,0:09:21.02,Default,,0,0,0,,featuring anime and\Ngame characters
+Dialogue: 1,0:09:21.02,0:09:22.65,Default,,0,0,0,,you might be familiar with.
+Dialogue: 1,0:09:22.65,0:09:25.77,Default,,0,0,0,,And in Europe, especially\NGermany, new tabletop games
+Dialogue: 1,0:09:25.77,0:09:28.86,Default,,0,0,0,,are created every year\Ndue to popular demand.
+Dialogue: 1,0:09:28.86,0:09:31.07,Default,,0,0,0,,There're lots of genres\Nand types, too!
+Dialogue: 1,0:09:31.07,0:09:33.66,Default,,0,0,0,,Some require things like\Nintellect and strategy,
+Dialogue: 1,0:09:33.66,0:09:36.45,Default,,0,0,0,,while others are based\Non pure, dumb luck!
+Dialogue: 1,0:09:36.45,0:09:37.54,Default,,0,0,0,,[SHOUTA]\NMan.
+Dialogue: 1,0:09:37.54,0:09:40.33,Default,,0,0,0,,Just how big is the\Nlibrary of her brain?
+Dialogue: 1,0:09:40.33,0:09:42.58,Default,,0,0,0,,Then again, she's always\Nbeen like this.
+Dialogue: 1,0:09:42.58,0:09:44.08,Default,,0,0,0,,Ever since we were kids.
+Dialogue: 1,0:09:44.08,0:09:46.17,Default,,0,0,0,,Okay then. How 'bout...
+Dialogue: 1,0:09:46.17,0:09:47.84,Default,,0,0,0,,...we give this one a try.
+Dialogue: 1,0:09:47.84,0:09:50.13,Default,,0,0,0,,{\i1}Kakerlaken Poker.{\i0}
+Dialogue: 1,0:09:50.13,0:09:53.05,Default,,0,0,0,,I've never heard of\Nthat one, but okay.
+Dialogue: 1,0:09:53.05,0:09:54.93,Default,,0,0,0,,Interesting. That name...
+Dialogue: 1,0:09:54.93,0:09:57.76,Default,,0,0,0,,Yeah. It means\N"cockroach" in German.
+Dialogue: 1,0:09:57.76,0:10:00.43,Default,,0,0,0,,But that's not the only pest\Nwe'll have to deal with!
+Dialogue: 1,0:10:00.43,0:10:03.98,Default,,0,0,0,,Flies, scorpions, spiders,\Ntoad, rats, bats, bugs.
+Dialogue: 1,0:10:03.98,0:10:04.94,Default,,0,0,0,,If it creeps you out,
+Dialogue: 1,0:10:04.94,0:10:07.65,Default,,0,0,0,,chances are there's a card\Nfor it in this game!
+Dialogue: 1,0:10:07.65,0:10:09.23,Default,,0,0,0,,The best advice I can give?
+Dialogue: 1,0:10:09.23,0:10:11.70,Default,,0,0,0,,You have to be really good at\Nbluffing with a straight face.
+Dialogue: 1,0:10:11.70,0:10:14.45,Default,,0,0,0,,That's how you force your pest\Ncards on the other players.
+Dialogue: 1,0:10:14.45,0:10:15.95,Default,,0,0,0,,You said bluffing?
+Dialogue: 1,0:10:15.95,0:10:17.28,Default,,0,0,0,,Never heard of that.
+Dialogue: 1,0:10:17.28,0:10:20.29,Default,,0,0,0,,To put it more simply, bluffing\Nmeans the same thing as lying.
+Dialogue: 1,0:10:20.29,0:10:23.08,Default,,0,0,0,,[gasps] What? Lying?
+Dialogue: 1,0:10:23.08,0:10:25.13,Default,,0,0,0,,This might get a\Nlittle tricky, huh?
+Dialogue: 1,0:10:25.13,0:10:26.59,Default,,0,0,0,,[BOTH]\NUh...
+Dialogue: 1,0:10:26.59,0:10:28.21,Default,,0,0,0,,Let's break it down!
+Dialogue: 1,0:10:28.21,0:10:30.42,Default,,0,0,0,,The first player hands\Nanother player a card,
+Dialogue: 1,0:10:30.42,0:10:33.18,Default,,0,0,0,,making sure to keep it\Nfacedown on the table.
+Dialogue: 1,0:10:33.18,0:10:34.22,Default,,0,0,0,,They then say the name
+Dialogue: 1,0:10:34.22,0:10:36.72,Default,,0,0,0,,of one of the eight creepy\Ncrawlies featured in the game.
+Dialogue: 1,0:10:36.72,0:10:39.35,Default,,0,0,0,,It's a cockroach!
+Dialogue: 1,0:10:39.35,0:10:41.56,Default,,0,0,0,,[MIDORI] They can be honest\Nand say what it really is,
+Dialogue: 1,0:10:41.56,0:10:44.85,Default,,0,0,0,,or they can bluff and say\Nthe name of a different pest.
+Dialogue: 1,0:10:44.85,0:10:46.69,Default,,0,0,0,,The one receiving\Nthe card then guesses
+Dialogue: 1,0:10:46.69,0:10:47.98,Default,,0,0,0,,if that was a lie or not.
+Dialogue: 1,0:10:47.98,0:10:51.78,Default,,0,0,0,,If the receiver makes a verbal\Ndecision, they flip the card.
+Dialogue: 1,0:10:51.78,0:10:55.36,Default,,0,0,0,,Liar. This is not a cockroach!
+Dialogue: 1,0:10:55.36,0:10:56.41,Default,,0,0,0,,Uh!
+Dialogue: 1,0:10:56.41,0:10:57.87,Default,,0,0,0,,[MIDORI]\NIf the guesser gets it right,
+Dialogue: 1,0:10:57.87,0:11:00.79,Default,,0,0,0,,the card is returned\Nto the sender, faceup.
+Dialogue: 1,0:11:00.79,0:11:02.16,Default,,0,0,0,,If the guesser gets it wrong,
+Dialogue: 1,0:11:02.16,0:11:05.29,Default,,0,0,0,,the card is placed\Nfaceup in front of them.
+Dialogue: 1,0:11:05.29,0:11:08.00,Default,,0,0,0,,The one who ends up with\Nthe pest begins the next turn,
+Dialogue: 1,0:11:08.00,0:11:10.25,Default,,0,0,0,,choosing a receiver and\Nplaying a new card.
+Dialogue: 1,0:11:10.25,0:11:12.05,Default,,0,0,0,,Better believe it's a toad!
+Dialogue: 1,0:11:12.05,0:11:13.97,Default,,0,0,0,,You don't have to make\Na guess, though.
+Dialogue: 1,0:11:13.97,0:11:16.01,Default,,0,0,0,,You can also decide to pass.
+Dialogue: 1,0:11:16.01,0:11:18.05,Default,,0,0,0,,If that's the road you take...
+Dialogue: 1,0:11:18.05,0:11:20.26,Default,,0,0,0,,This is a bat, for sure.
+Dialogue: 1,0:11:20.26,0:11:21.47,Default,,0,0,0,,I'm passing.
+Dialogue: 1,0:11:21.47,0:11:23.73,Default,,0,0,0,,[MIDORI] ...you declare the pass\Nand then look at the card
+Dialogue: 1,0:11:23.73,0:11:25.39,Default,,0,0,0,,without showing it\Nto anyone else.
+Dialogue: 1,0:11:25.39,0:11:27.40,Default,,0,0,0,,You then claim the name\Nof one of the eight pests
+Dialogue: 1,0:11:27.40,0:11:29.06,Default,,0,0,0,,and hand the card, facedown,
+Dialogue: 1,0:11:29.06,0:11:30.94,Default,,0,0,0,,to any player who\Nhasn't seen it yet.
+Dialogue: 1,0:11:30.94,0:11:32.53,Default,,0,0,0,,This is a spider.
+Dialogue: 1,0:11:32.53,0:11:35.11,Default,,0,0,0,,Here's the fun part.\NYou can say the name
+Dialogue: 1,0:11:35.11,0:11:38.91,Default,,0,0,0,,of whatever pest you want no\Nmatter what was said before.
+Dialogue: 1,0:11:38.91,0:11:41.49,Default,,0,0,0,,If you end up with four of\Nthe same pest cards faceup
+Dialogue: 1,0:11:41.49,0:11:43.91,Default,,0,0,0,,in front of you, or if\Nyou manage to collect
+Dialogue: 1,0:11:43.91,0:11:47.33,Default,,0,0,0,,all eight types of\Npests, you lose.
+Dialogue: 1,0:11:47.33,0:11:49.29,Default,,0,0,0,,See? Pretty easy, right?
+Dialogue: 1,0:11:49.29,0:11:50.67,Default,,0,0,0,,I guess.
+Dialogue: 1,0:11:50.67,0:11:54.55,Default,,0,0,0,,I think I get it, but\NI also think I don't.
+Dialogue: 1,0:11:54.55,0:11:55.92,Default,,0,0,0,,Uh?
+Dialogue: 1,0:11:55.92,0:11:56.93,Default,,0,0,0,,[MIKI]\NMm!
+Dialogue: 1,0:11:56.93,0:11:59.39,Default,,0,0,0,,You'll get the hang of it\Nonce we start playing.
+Dialogue: 1,0:11:59.39,0:12:01.43,Default,,0,0,0,,Let's begin!
+Dialogue: 1,0:12:01.93,0:12:04.60,Default,,0,0,0,,[AYA humming]
+Dialogue: 1,0:12:07.35,0:12:08.69,Default,,0,0,0,,Okay.
+Dialogue: 1,0:12:08.69,0:12:11.06,Default,,0,0,0,,So, Tanoue, why don't you start?
+Dialogue: 1,0:12:11.06,0:12:12.86,Default,,0,0,0,,Uh, sure!
+Dialogue: 1,0:12:12.86,0:12:13.98,Default,,0,0,0,,[SHOUTA]\NThis is it!
+Dialogue: 1,0:12:13.98,0:12:15.03,Default,,0,0,0,,Time to make my move
+Dialogue: 1,0:12:15.03,0:12:18.24,Default,,0,0,0,,and truly bond with my dream\Ngirl through this game!
+Dialogue: 1,0:12:18.24,0:12:20.62,Default,,0,0,0,,My card's comin' to you,\NTakayashiki!
+Dialogue: 1,0:12:20.62,0:12:23.03,Default,,0,0,0,,Fine! Bring it on!
+Dialogue: 1,0:12:23.03,0:12:26.12,Default,,0,0,0,,[SHOUTA]\NThis is... a cockroach.
+Dialogue: 1,0:12:26.12,0:12:28.79,Default,,0,0,0,,[AYA] Uh, okay. So now\NI'm supposed to guess
+Dialogue: 1,0:12:28.79,0:12:30.71,Default,,0,0,0,,if this is a cockroach\Nor not, right?
+Dialogue: 1,0:12:30.71,0:12:33.09,Default,,0,0,0,,Right. If you suspect\Nit's a cockroach,
+Dialogue: 1,0:12:33.09,0:12:35.76,Default,,0,0,0,,say, "This is a cockroach,"\Nand flip the card.
+Dialogue: 1,0:12:35.76,0:12:38.30,Default,,0,0,0,,If you suspect it's another\Npest, you still flip the card,
+Dialogue: 1,0:12:38.30,0:12:41.89,Default,,0,0,0,,but first you say,\N"This is {\i1}not{\i0} a cockroach."
+Dialogue: 1,0:12:41.89,0:12:43.31,Default,,0,0,0,,[AYA]\NHmm...
+Dialogue: 1,0:12:43.31,0:12:45.72,Default,,0,0,0,,It's a total shot\Nin the dark, huh?
+Dialogue: 1,0:12:45.72,0:12:47.64,Default,,0,0,0,,I'll just guess, then!
+Dialogue: 1,0:12:47.64,0:12:51.23,Default,,0,0,0,,This is not a cockroach!
+Dialogue: 1,0:12:51.23,0:12:53.11,Default,,0,0,0,,Oh, no! It is one!
+Dialogue: 1,0:12:53.11,0:12:54.48,Default,,0,0,0,,[gasping]
+Dialogue: 1,0:12:54.48,0:12:56.49,Default,,0,0,0,,You got me this time.\NPretty slick!
+Dialogue: 1,0:12:56.49,0:12:58.45,Default,,0,0,0,,[stammers, laughs nervously]
+Dialogue: 1,0:12:58.45,0:13:01.45,Default,,0,0,0,,[SHOUTA] Way to make a first\Nimpression, Shouta, you jerk!
+Dialogue: 1,0:13:01.45,0:13:03.07,Default,,0,0,0,,What the heck are you doing?
+Dialogue: 1,0:13:03.07,0:13:04.83,Default,,0,0,0,,Since you guessed wrong\Nthis time around,
+Dialogue: 1,0:13:04.83,0:13:07.54,Default,,0,0,0,,make sure to keep that card\Nfaceup in front of you.
+Dialogue: 1,0:13:07.54,0:13:09.16,Default,,0,0,0,,[AYA]\N'Kay...
+Dialogue: 1,0:13:09.16,0:13:10.54,Default,,0,0,0,,[MIDORI]\NDon't be too bummed, Aya.
+Dialogue: 1,0:13:10.54,0:13:12.75,Default,,0,0,0,,The one who fails gets\Nto start the next round.
+Dialogue: 1,0:13:12.75,0:13:15.13,Default,,0,0,0,,Right! It's payback time!
+Dialogue: 1,0:13:15.13,0:13:17.63,Default,,0,0,0,,Here, have a fly, Tanoue!
+Dialogue: 1,0:13:17.63,0:13:21.18,Default,,0,0,0,,Oh. Um. Let's see here...
+Dialogue: 1,0:13:21.18,0:13:22.68,Default,,0,0,0,,[AYA]\NWe haven't got all day.
+Dialogue: 1,0:13:22.68,0:13:25.93,Default,,0,0,0,,Is it a fly, or is it not?
+Dialogue: 1,0:13:25.93,0:13:27.97,Default,,0,0,0,,[SHOUTA]\NI'm at a total loss.
+Dialogue: 1,0:13:27.97,0:13:31.27,Default,,0,0,0,,But she doesn't\Nseem to be lying.
+Dialogue: 1,0:13:31.27,0:13:32.73,Default,,0,0,0,,I say fly...
+Dialogue: 1,0:13:32.73,0:13:34.77,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:13:34.77,0:13:37.15,Default,,0,0,0,,No! But what gave me away?
+Dialogue: 1,0:13:37.15,0:13:39.61,Default,,0,0,0,,Nothing did!\NI was just guessing!
+Dialogue: 1,0:13:39.61,0:13:40.61,Default,,0,0,0,,[SHOUTA]\NI mean...
+Dialogue: 1,0:13:40.61,0:13:44.20,Default,,0,0,0,,It's really hard to picture such\Na sweetheart lying to anyone.
+Dialogue: 1,0:13:44.20,0:13:46.66,Default,,0,0,0,,[AYA grumbles]\NNow I have two.
+Dialogue: 1,0:13:46.66,0:13:49.91,Default,,0,0,0,,[MIDORI] You failed again, Aya.\NSo you know whose turn it is.
+Dialogue: 1,0:13:49.91,0:13:51.29,Default,,0,0,0,,Oh, I sure do!
+Dialogue: 1,0:13:51.29,0:13:54.04,Default,,0,0,0,,How 'bout a lovely,\Nlittle scorpion?
+Dialogue: 1,0:13:54.04,0:13:55.29,Default,,0,0,0,,[SHOUTA]\NOh, crap.
+Dialogue: 1,0:13:55.29,0:13:58.92,Default,,0,0,0,,I'm pretty sure it's a scorpion,\Nbut I can't keep beating her.
+Dialogue: 1,0:13:58.92,0:14:01.42,Default,,0,0,0,,She'll really start\Nto resent me.
+Dialogue: 1,0:14:01.42,0:14:04.51,Default,,0,0,0,,Man. That's a tough call.
+Dialogue: 1,0:14:04.51,0:14:08.68,Default,,0,0,0,,[MIKI] I think he's\Nhead over heels for Aya.
+Dialogue: 1,0:14:08.68,0:14:11.02,Default,,0,0,0,,That would explain this morning.
+Dialogue: 1,0:14:12.89,0:14:15.48,Default,,0,0,0,,Gee. You're really good\Nat this bluffing thing.
+Dialogue: 1,0:14:15.48,0:14:17.15,Default,,0,0,0,,Guess I'm gonna have to pass it!
+Dialogue: 1,0:14:17.15,0:14:19.57,Default,,0,0,0,,Sha-bam!
+Dialogue: 1,0:14:19.57,0:14:21.61,Default,,0,0,0,,[SHOUTA]\NKnew it was a scorpion.
+Dialogue: 1,0:14:21.61,0:14:23.99,Default,,0,0,0,,I pass to Takekasa!
+Dialogue: 1,0:14:23.99,0:14:27.41,Default,,0,0,0,,Okay. This is... a fly!
+Dialogue: 1,0:14:30.20,0:14:32.16,Default,,0,0,0,,[SHOUTA]\NWhat's with that look?
+Dialogue: 1,0:14:32.16,0:14:34.37,Default,,0,0,0,,[MIKI]\NThis is not a fly.
+Dialogue: 1,0:14:34.37,0:14:38.80,Default,,0,0,0,,[AYA] Whoa! Awesome!\NMiki, are you psychic, or what?
+Dialogue: 1,0:14:38.80,0:14:39.75,Default,,0,0,0,,[MIKI]\NNot at all.
+Dialogue: 1,0:14:39.75,0:14:43.34,Default,,0,0,0,,I was just getting weird vibes,\Nlike he might be lying.
+Dialogue: 1,0:14:43.34,0:14:44.47,Default,,0,0,0,,You idiot.
+Dialogue: 1,0:14:44.47,0:14:46.55,Default,,0,0,0,,If you hesitate before\Ndeclaring a card,
+Dialogue: 1,0:14:46.55,0:14:49.31,Default,,0,0,0,,it's extremely obvious\Nthat you're bluffing.
+Dialogue: 1,0:14:49.31,0:14:51.93,Default,,0,0,0,,[SHOUTA] Ooh. This chick\Nis a real piece of work!
+Dialogue: 1,0:14:51.93,0:14:53.48,Default,,0,0,0,,Hey. Ono!
+Dialogue: 1,0:14:53.48,0:14:55.48,Default,,0,0,0,,This is a stink bug!
+Dialogue: 1,0:14:55.48,0:14:57.61,Default,,0,0,0,,It's a stink bug.
+Dialogue: 1,0:14:57.61,0:14:58.69,Default,,0,0,0,,[SHOUTA yelps]
+Dialogue: 1,0:14:58.69,0:14:59.86,Default,,0,0,0,,You realize
+Dialogue: 1,0:14:59.86,0:15:02.40,Default,,0,0,0,,this is your first time\Never playing this game.
+Dialogue: 1,0:15:02.40,0:15:04.90,Default,,0,0,0,,That would mean it's your first\Ntime seeing all eight creatures,
+Dialogue: 1,0:15:04.90,0:15:06.36,Default,,0,0,0,,and memorizing them\Nis a bit harder
+Dialogue: 1,0:15:06.36,0:15:07.95,Default,,0,0,0,,for newer players to manage.
+Dialogue: 1,0:15:07.95,0:15:10.45,Default,,0,0,0,,'Stink bug' is not\Na common insect.
+Dialogue: 1,0:15:10.45,0:15:11.66,Default,,0,0,0,,If you wanted to fool me,
+Dialogue: 1,0:15:11.66,0:15:13.83,Default,,0,0,0,,you should've said something\Nlike a fly or a cockroach.
+Dialogue: 1,0:15:13.83,0:15:16.21,Default,,0,0,0,,Those are\Nextraordinarily common.
+Dialogue: 1,0:15:16.21,0:15:17.29,Default,,0,0,0,,[SHOUTA]\NGood grief.
+Dialogue: 1,0:15:17.29,0:15:18.29,Default,,0,0,0,,I didn't know we were playing
+Dialogue: 1,0:15:18.29,0:15:20.92,Default,,0,0,0,,the {\i1}Kakerlaken Poker{\i0}\Nworld champ over here.
+Dialogue: 1,0:15:20.92,0:15:24.63,Default,,0,0,0,,Got it? If you do, then go ahead\Nand play your next card.
+Dialogue: 1,0:15:24.63,0:15:27.05,Default,,0,0,0,,[SHOUTA]\NFine. Here, Takekasa.
+Dialogue: 1,0:15:27.05,0:15:28.39,Default,,0,0,0,,This is a toad.
+Dialogue: 1,0:15:28.39,0:15:29.72,Default,,0,0,0,,[MIKI]\NI choose to pass.
+Dialogue: 1,0:15:29.72,0:15:31.77,Default,,0,0,0,,Here you go, Aya.\NThis is a toad.
+Dialogue: 1,0:15:31.77,0:15:33.52,Default,,0,0,0,,[AYA]\NThis is not a toad!
+Dialogue: 1,0:15:33.52,0:15:35.81,Default,,0,0,0,,No! Foiled again!
+Dialogue: 1,0:15:35.81,0:15:37.27,Default,,0,0,0,,[AYA]\NThis is a rat!
+Dialogue: 1,0:15:37.27,0:15:40.52,Default,,0,0,0,,[SHOUTA]\NI pass. Want a nice, fat rat?
+Dialogue: 1,0:15:40.52,0:15:41.48,Default,,0,0,0,,[MIKI]\NIt is a rat.
+Dialogue: 1,0:15:41.48,0:15:43.61,Default,,0,0,0,,[SHOUTA]\NGah! You're good at this!
+Dialogue: 1,0:15:43.61,0:15:45.36,Default,,0,0,0,,This is a stink bug!
+Dialogue: 1,0:15:45.36,0:15:46.40,Default,,0,0,0,,[MIKI]\NIt is, indeed.
+Dialogue: 1,0:15:46.40,0:15:48.37,Default,,0,0,0,,[SHOUTA]\NWha--? No fair!
+Dialogue: 1,0:15:48.37,0:15:49.82,Default,,0,0,0,,--[AYA] It's a fly!\N--[COACH] Here we go!
+Dialogue: 1,0:15:49.82,0:15:50.99,Default,,0,0,0,,--[MIKI] Yes, it is.\N--[ATHLETES] Left, left...!
+Dialogue: 1,0:15:50.99,0:15:52.58,Default,,0,0,0,,--[AYA] Aww!\N--[ATHLETES] Right, right...!
+Dialogue: 1,0:15:52.58,0:15:55.62,Default,,0,0,0,,[AYA] Okay, Miki!\NBelieve this is a cockroach?
+Dialogue: 1,0:15:55.62,0:15:57.92,Default,,0,0,0,,I do, as a matter of fact.
+Dialogue: 1,0:15:57.92,0:16:00.42,Default,,0,0,0,,[AYA]\NWhat? Stop it!
+Dialogue: 1,0:16:00.42,0:16:03.25,Default,,0,0,0,,That's quite impressive.\NYou're on a roll!
+Dialogue: 1,0:16:03.25,0:16:07.51,Default,,0,0,0,,Thanks. I really like this game.\NIt's right up my alley.
+Dialogue: 1,0:16:07.51,0:16:10.89,Default,,0,0,0,,[AYA]\NNo! What a disaster!
+Dialogue: 1,0:16:10.89,0:16:12.43,Default,,0,0,0,,[SHOUTA]\NIt's looking grim.
+Dialogue: 1,0:16:12.43,0:16:14.22,Default,,0,0,0,,Takayashiki has\Nthree cockroaches
+Dialogue: 1,0:16:14.22,0:16:16.52,Default,,0,0,0,,as well as three flies.
+Dialogue: 1,0:16:16.52,0:16:19.10,Default,,0,0,0,,She gets either one\Nand she loses the game.
+Dialogue: 1,0:16:19.10,0:16:20.52,Default,,0,0,0,,It's not her fault!
+Dialogue: 1,0:16:20.52,0:16:23.44,Default,,0,0,0,,She's so angelic she's\Nincapable of deception.
+Dialogue: 1,0:16:23.44,0:16:25.57,Default,,0,0,0,,She's too precious\Nfor this world!
+Dialogue: 1,0:16:25.57,0:16:26.95,Default,,0,0,0,,Cheer up, Aya.
+Dialogue: 1,0:16:26.95,0:16:28.82,Default,,0,0,0,,It's your turn again,\Nso choose well.
+Dialogue: 1,0:16:28.82,0:16:30.41,Default,,0,0,0,,Roger that.
+Dialogue: 1,0:16:30.41,0:16:31.70,Default,,0,0,0,,[SHOUTA]\NWhat can I do to make sure
+Dialogue: 1,0:16:31.70,0:16:33.95,Default,,0,0,0,,she doesn't lose this round?
+Dialogue: 1,0:16:33.95,0:16:37.83,Default,,0,0,0,,The time has come!\NThis is a cockroach!
+Dialogue: 1,0:16:37.83,0:16:40.21,Default,,0,0,0,,[SHOUTA]\NWhoa. Talk about a gutsy move.
+Dialogue: 1,0:16:40.21,0:16:42.29,Default,,0,0,0,,If I agree that it's a\Ncockroach and it turns out
+Dialogue: 1,0:16:42.29,0:16:44.42,Default,,0,0,0,,she's telling the truth,\Nthat's game over man!
+Dialogue: 1,0:16:44.42,0:16:45.71,Default,,0,0,0,,She loses!
+Dialogue: 1,0:16:45.71,0:16:47.34,Default,,0,0,0,,That's way too risky.
+Dialogue: 1,0:16:47.34,0:16:50.55,Default,,0,0,0,,Oh, I get it.\NShe's finally lying.
+Dialogue: 1,0:16:50.55,0:16:54.06,Default,,0,0,0,,This must not be a cockroach.
+Dialogue: 1,0:16:54.06,0:16:57.10,Default,,0,0,0,,She really is the worst liar\NI've ever seen in my life.
+Dialogue: 1,0:16:57.10,0:16:59.02,Default,,0,0,0,,But I can't exactly\Ncall her out.
+Dialogue: 1,0:16:59.02,0:17:02.06,Default,,0,0,0,,That would be just as mean as\Nmaking her lose at this point.
+Dialogue: 1,0:17:02.06,0:17:06.90,Default,,0,0,0,,I should play it safe and\Npass like the nice guy I am.
+Dialogue: 1,0:17:06.90,0:17:09.65,Default,,0,0,0,,Wait a minute! I'm on\Nthe verge of losing, too!
+Dialogue: 1,0:17:09.65,0:17:12.82,Default,,0,0,0,,If this card turns out\Nto be a bat, I'm toast.
+Dialogue: 1,0:17:12.82,0:17:15.62,Default,,0,0,0,,That's it! I figured\Nout her strategy!
+Dialogue: 1,0:17:15.62,0:17:18.41,Default,,0,0,0,,That must be why I'm her target!
+Dialogue: 1,0:17:18.41,0:17:21.08,Default,,0,0,0,,I could always pass and\Nhave a showdown with Ono.
+Dialogue: 1,0:17:21.08,0:17:23.96,Default,,0,0,0,,If I want to be crushed\Nlike a stink bug!
+Dialogue: 1,0:17:23.96,0:17:26.71,Default,,0,0,0,,And Takekasa has a\Ndamm near perfect score.
+Dialogue: 1,0:17:26.71,0:17:29.80,Default,,0,0,0,,It'd be just as\Ntough beating her.
+Dialogue: 1,0:17:29.80,0:17:32.26,Default,,0,0,0,,[MIKI] I bet he's considering\Nevery possible outcome
+Dialogue: 1,0:17:32.26,0:17:34.10,Default,,0,0,0,,in hopes of saving Aya.
+Dialogue: 1,0:17:34.10,0:17:37.31,Default,,0,0,0,,[SHOUTA] Her intuition is as\Nsharp as a scorpion's stinger.
+Dialogue: 1,0:17:37.31,0:17:38.73,Default,,0,0,0,,I'm practically an\Nopen book for her
+Dialogue: 1,0:17:38.73,0:17:41.19,Default,,0,0,0,,to skim through\Nwhenever she likes.
+Dialogue: 1,0:17:41.19,0:17:43.02,Default,,0,0,0,,What play do I make?
+Dialogue: 1,0:17:43.02,0:17:44.73,Default,,0,0,0,,If I pass to protect\NTakayashiki,
+Dialogue: 1,0:17:44.73,0:17:47.36,Default,,0,0,0,,I could be next on\Nthe chopping block!
+Dialogue: 1,0:17:47.36,0:17:49.57,Default,,0,0,0,,No. I refuse to lose!
+Dialogue: 1,0:17:49.57,0:17:51.07,Default,,0,0,0,,[MIDORI]\NHurry up!
+Dialogue: 1,0:17:51.07,0:17:52.32,Default,,0,0,0,,So what'll it be?
+Dialogue: 1,0:17:52.32,0:17:53.91,Default,,0,0,0,,A showdown? Or a pass?
+Dialogue: 1,0:17:53.91,0:17:56.99,Default,,0,0,0,,Uh. I'm still thinking!
+Dialogue: 1,0:17:56.99,0:18:00.16,Default,,0,0,0,,[SHOUTA] If I trust my gut, then\Nthat card is definitely a bat,
+Dialogue: 1,0:18:00.16,0:18:02.00,Default,,0,0,0,,which means I can send\Nit back to Takayashiki
+Dialogue: 1,0:18:02.00,0:18:03.67,Default,,0,0,0,,without any repercussions.
+Dialogue: 1,0:18:03.67,0:18:05.75,Default,,0,0,0,,She doesn't have any bats yet!
+Dialogue: 1,0:18:05.75,0:18:07.13,Default,,0,0,0,,Here goes nothing!
+Dialogue: 1,0:18:07.13,0:18:08.17,Default,,0,0,0,,You're lying!
+Dialogue: 1,0:18:08.17,0:18:09.17,Default,,0,0,0,,Huh?!
+Dialogue: 1,0:18:09.17,0:18:12.05,Default,,0,0,0,,[SHOUTA]\NThis is... not a cockroach!
+Dialogue: 1,0:18:12.05,0:18:16.14,Default,,0,0,0,,What the heck? A fly?
+Dialogue: 1,0:18:16.14,0:18:18.14,Default,,0,0,0,,You have four flies.
+Dialogue: 1,0:18:18.14,0:18:19.77,Default,,0,0,0,,Meaning the loser is...
+Dialogue: 1,0:18:19.77,0:18:22.81,Default,,0,0,0,,No! It can't be!
+Dialogue: 1,0:18:22.81,0:18:23.90,Default,,0,0,0,,It can be.
+Dialogue: 1,0:18:23.90,0:18:26.90,Default,,0,0,0,,If you put the card that loses\Nyou the game into play.
+Dialogue: 1,0:18:26.90,0:18:30.28,Default,,0,0,0,,But I thought for sure he'd pass\Njust like all those other times.
+Dialogue: 1,0:18:30.28,0:18:32.90,Default,,0,0,0,,I thought getting rid\Nof it was so smart!
+Dialogue: 1,0:18:32.90,0:18:35.66,Default,,0,0,0,,Wah! Why, Tanoue?
+Dialogue: 1,0:18:35.66,0:18:37.62,Default,,0,0,0,,[AYA cries]
+Dialogue: 1,0:18:37.62,0:18:40.29,Default,,0,0,0,,[SHOUTA] I passed her cards\Nfor the entire freaking game,
+Dialogue: 1,0:18:40.29,0:18:44.29,Default,,0,0,0,,yet the one who dealt the\Nfinishing blow... was me!
+Dialogue: 1,0:18:44.29,0:18:46.54,Default,,0,0,0,,How could I be so stupid?
+Dialogue: 1,0:18:46.54,0:18:48.09,Default,,0,0,0,,[SHOUTA cries]
+Dialogue: 1,0:18:48.09,0:18:49.17,Default,,0,0,0,,Why are you acting like
+Dialogue: 1,0:18:49.17,0:18:51.59,Default,,0,0,0,,you're the one who\Nlost the game?
+Dialogue: 1,0:18:51.59,0:18:53.30,Default,,0,0,0,,[MIKI]\NAw, poor Tanoue.
+Dialogue: 1,0:18:53.30,0:18:56.59,Default,,0,0,0,,He was trying so\Nhard for Aya's sake.
+Dialogue: 1,0:18:56.59,0:19:00.06,Default,,0,0,0,,[sighs] I guess... I should\Nbe heading home now.
+Dialogue: 1,0:19:00.06,0:19:01.31,Default,,0,0,0,,[AYA]\NNot so fast!
+Dialogue: 1,0:19:01.31,0:19:03.02,Default,,0,0,0,,Uh...
+Dialogue: 1,0:19:03.02,0:19:05.40,Default,,0,0,0,,Could I talk to you for a sec?
+Dialogue: 1,0:19:15.03,0:19:18.28,Default,,0,0,0,,So. What's up? Are you okay?
+Dialogue: 1,0:19:18.28,0:19:23.25,Default,,0,0,0,,[AYA] Please feel free to\Ncorrect me if I'm wrong.
+Dialogue: 1,0:19:23.25,0:19:24.75,Default,,0,0,0,,Before we played the game,
+Dialogue: 1,0:19:24.75,0:19:27.79,Default,,0,0,0,,you said you forgot\Nsomething in the classroom.
+Dialogue: 1,0:19:27.79,0:19:29.34,Default,,0,0,0,,That was a bluff.
+Dialogue: 1,0:19:29.34,0:19:31.59,Default,,0,0,0,,Huh? Um. I, uh...
+Dialogue: 1,0:19:31.59,0:19:32.67,Default,,0,0,0,,[AYA laughs]
+Dialogue: 1,0:19:32.67,0:19:34.67,Default,,0,0,0,,What gave you a\Ncrazy idea like that?
+Dialogue: 1,0:19:34.67,0:19:37.09,Default,,0,0,0,,Then show me what\Nyou left behind!
+Dialogue: 1,0:19:37.09,0:19:39.60,Default,,0,0,0,,Like... Right now?
+Dialogue: 1,0:19:41.81,0:19:45.06,Default,,0,0,0,,Lighten up, will ya?\NI already figured it out.
+Dialogue: 1,0:19:45.06,0:19:47.02,Default,,0,0,0,,You did what now?
+Dialogue: 1,0:19:47.02,0:19:48.98,Default,,0,0,0,,There's no need to\Nkeep it secret.
+Dialogue: 1,0:19:48.98,0:19:52.03,Default,,0,0,0,,I kinda stink at games.\NAs you know.
+Dialogue: 1,0:19:52.03,0:19:55.32,Default,,0,0,0,,But my keen women's intuition\Nmore than makes up for that!
+Dialogue: 1,0:19:55.32,0:19:57.86,Default,,0,0,0,,[SHOUTA]\NNo way! There's just no way!
+Dialogue: 1,0:19:57.86,0:20:00.62,Default,,0,0,0,,She figured out that\NI have a crush on her?
+Dialogue: 1,0:20:00.62,0:20:01.74,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:20:01.74,0:20:03.83,Default,,0,0,0,,[SHOUTA]\NShe's taking it remarkably well.
+Dialogue: 1,0:20:03.83,0:20:05.71,Default,,0,0,0,,Is it because she likes me back?
+Dialogue: 1,0:20:05.71,0:20:06.87,Default,,0,0,0,,Tell me.
+Dialogue: 1,0:20:06.87,0:20:09.33,Default,,0,0,0,,And answer honestly.
+Dialogue: 1,0:20:09.33,0:20:11.67,Default,,0,0,0,,You're totally hung up\Non Midori, aren't you?
+Dialogue: 1,0:20:11.67,0:20:14.13,Default,,0,0,0,,Huh? Midori?
+Dialogue: 1,0:20:14.13,0:20:16.67,Default,,0,0,0,,You... You can't\Npossibly be serious!
+Dialogue: 1,0:20:16.67,0:20:18.01,Default,,0,0,0,,Never in a million years!
+Dialogue: 1,0:20:18.01,0:20:20.14,Default,,0,0,0,,Ono and I barely\Nqualify as friends.
+Dialogue: 1,0:20:20.14,0:20:22.06,Default,,0,0,0,,It's a tale as old as time.
+Dialogue: 1,0:20:22.06,0:20:24.10,Default,,0,0,0,,You fell for you\Nchildhood friend!
+Dialogue: 1,0:20:24.10,0:20:25.56,Default,,0,0,0,,Know what gave it away?
+Dialogue: 1,0:20:25.56,0:20:27.52,Default,,0,0,0,,The only time a boy\Nplays a silly game
+Dialogue: 1,0:20:27.52,0:20:29.23,Default,,0,0,0,,with three girls is\Nwhen he likes one!
+Dialogue: 1,0:20:29.23,0:20:33.11,Default,,0,0,0,,[SHOUTA] Well. You might\Nbe onto something there.
+Dialogue: 1,0:20:33.11,0:20:35.07,Default,,0,0,0,,What is taking them so long?
+Dialogue: 1,0:20:35.07,0:20:36.69,Default,,0,0,0,,Must have a lot to say.
+Dialogue: 1,0:20:36.69,0:20:38.61,Default,,0,0,0,,[AYA]\NI can see why you fell for her!
+Dialogue: 1,0:20:38.61,0:20:41.03,Default,,0,0,0,,She is a little weird,\Nbut she's super pretty.
+Dialogue: 1,0:20:41.03,0:20:43.41,Default,,0,0,0,,And I know she tends to keep\Nher guard up around everyone,
+Dialogue: 1,0:20:43.41,0:20:45.29,Default,,0,0,0,,but I'll try to help\Nyou out with that okay?
+Dialogue: 1,0:20:45.29,0:20:47.75,Default,,0,0,0,,--Listen! It's not like that!\N--Eh, love will endure!
+Dialogue: 1,0:20:47.75,0:20:49.42,Default,,0,0,0,,We'll get through this together!
+Dialogue: 1,0:20:49.42,0:20:50.63,Default,,0,0,0,,On that note, I'll see ya!
+Dialogue: 1,0:20:50.63,0:20:51.79,Default,,0,0,0,,Ah! Hang on!
+Dialogue: 1,0:20:51.79,0:20:53.54,Default,,0,0,0,,[AYA]\NHey! Let's play another round!
+Dialogue: 1,0:20:53.54,0:20:55.34,Default,,0,0,0,,I'm feeling lucky!
+Dialogue: 1,0:20:55.34,0:20:57.42,Default,,0,0,0,,[SHOUTA]\NAbsolutely unbelievable.
+Dialogue: 1,0:20:57.42,0:21:01.68,Default,,0,0,0,,Her woman's intuition is about\Nas keen as her card playing!
+Dialogue: 1,0:21:03.10,0:21:05.52,Default,,0,0,0,,[AYA]\NWow. Two fun days in row!
+Dialogue: 1,0:21:05.52,0:21:07.52,Default,,0,0,0,,I hope we're starting a trend!
+Dialogue: 1,0:21:07.52,0:21:08.56,Default,,0,0,0,,[MIKI]\NMm-hm.
+Dialogue: 1,0:21:08.56,0:21:10.10,Default,,0,0,0,,Wanna know a secret?
+Dialogue: 1,0:21:10.10,0:21:12.86,Default,,0,0,0,,It turns out that Tanoue\Nhas a thing for Midori!
+Dialogue: 1,0:21:12.86,0:21:14.40,Default,,0,0,0,,It was kind of obvious.
+Dialogue: 1,0:21:14.40,0:21:15.48,Default,,0,0,0,,[gasps]
+Dialogue: 1,0:21:15.48,0:21:17.99,Default,,0,0,0,,Think we've got a\Nheartbreaker on our hands.
+Dialogue: 1,0:21:17.99,0:21:19.86,Default,,0,0,0,,Hey, Aya, did you\Nsay something?
+Dialogue: 1,0:21:19.86,0:21:21.36,Default,,0,0,0,,Nope, not this time!
+Dialogue: 1,0:21:21.36,0:21:24.83,Default,,0,0,0,,Say. How about the next\Ntime we play games,
+Dialogue: 1,0:21:24.83,0:21:26.45,Default,,0,0,0,,we invite Tanoue!
+Dialogue: 1,0:21:26.45,0:21:28.25,Default,,0,0,0,,Ugh. But why him?
+Dialogue: 1,0:21:28.25,0:21:29.87,Default,,0,0,0,,[AYA]\NWe've been through this before!
+Dialogue: 1,0:21:29.87,0:21:32.33,Default,,0,0,0,,The more the merrier!
+Dialogue: 1,0:21:32.33,0:21:33.75,Default,,0,0,0,,[MIKI]\NI suppose
+Dialogue: 1,0:21:33.75,0:21:36.25,Default,,0,0,0,,hanging out with classmates\Nwas as foreign to me
+Dialogue: 1,0:21:36.25,0:21:39.47,Default,,0,0,0,,as the wonderful games\NMidori introduced us to.
+Dialogue: 1,0:21:39.47,0:21:43.51,Default,,0,0,0,,I never knew it could be...
+Dialogue: 1,0:21:43.51,0:21:45.35,Default,,0,0,0,,...so fun.
+Dialogue: 1,0:21:45.35,0:21:48.02,Default,,0,0,0,,[AYA]\NMiki! Don't fall behind!
+Dialogue: 1,0:21:48.02,0:21:49.52,Default,,0,0,0,,Gotta keep up!
+Dialogue: 1,0:21:49.52,0:21:51.69,Default,,0,0,0,,[MIKI]\NComing!
+Dialogue: 1,0:21:51.69,0:21:54.94,Default,,0,0,0,,[MIKI] I hope the way home\Nis always this much fun.
+Dialogue: 1,0:21:54.94,0:21:56.77,Default,,0,0,0,,Always.
+Dialogue: 1,0:23:30.08,0:23:32.83,Default,,0,0,0,,[AYA] We're breaking out the\Ngames at my house next time!
+Dialogue: 1,0:23:32.83,0:23:36.08,Default,,0,0,0,,My sister's friend, Maki,\Neven gets in on the action.
+Dialogue: 1,0:23:36.08,0:23:39.29,Default,,0,0,0,,Huh? Miki, do you know\Nher from somewhere?
+
+ 
